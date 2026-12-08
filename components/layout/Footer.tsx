@@ -128,6 +128,12 @@ export function Footer() {
               <li>통신판매업: 제 2025-수원영통-1499호</li>
               <li>전화: 010-8111-9370</li>
               <li>주소: 경기도 수원시 영통구 삼성로 186-1 4층</li>
+              <li>
+                개발사:{" "}
+                <a href="https://reumlab.com" target="_blank" rel="noopener" className="underline hover:text-primary">
+                  름랩 (reumlab.com)
+                </a>
+              </li>
             </ul>
           </div>
           <div className="flex flex-col items-center justify-between gap-4 md:flex-row">
